@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conversor de Imagem para PDF</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="container">
+    <section class="card">
+      <h1>Conversor de Imagem para PDF</h1>
+      <p>Selecione uma ou mais imagens e gere um arquivo PDF automaticamente.</p>
+
+      <label class="upload-box">
+        <input type="file" id="imageInput" accept="image/*" multiple />
+        <span>Clique para selecionar imagens</span>
+      </label>
+
+      <div id="preview" class="preview"></div>
+
+      <button id="convertBtn">Gerar PDF</button>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
